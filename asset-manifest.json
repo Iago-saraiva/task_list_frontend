@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/task_list_frontend.git/static/css/main.9916af09.css",
+    "main.js": "/task_list_frontend.git/static/js/main.66779bb3.js",
+    "static/js/453.ae2aef1d.chunk.js": "/task_list_frontend.git/static/js/453.ae2aef1d.chunk.js",
+    "static/media/base_model_sd_xl.jpeg": "/task_list_frontend.git/static/media/base_model_sd_xl.799af83de602d822bb52.jpeg",
+    "index.html": "/task_list_frontend.git/index.html",
+    "main.9916af09.css.map": "/task_list_frontend.git/static/css/main.9916af09.css.map",
+    "main.66779bb3.js.map": "/task_list_frontend.git/static/js/main.66779bb3.js.map",
+    "453.ae2aef1d.chunk.js.map": "/task_list_frontend.git/static/js/453.ae2aef1d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9916af09.css",
+    "static/js/main.66779bb3.js"
+  ]
+}
